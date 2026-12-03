@@ -7,9 +7,8 @@
 	"title": "Développeur Fullstack Sénior",
 	"punchLines": [
 		"+15 ans d'expérience en développement Fullstack",
-		"Expérience en startups et projets autonomes",
-		"Expertise en TypeScript, Node.js et NestJS",
-		"Tests, intégration et déploiement continus sur tous mes projets"
+		"Expertise en TypeScript, Node.js, NestJS, React et Next.js",
+		"Produits conçus, livrés et maintenus de bout en bout"
 	],
 	"stackOverFlowUrl": "https://stackoverflow.com/users/2988788",
 	"drivingLicence": "Permis de conduire B",
@@ -33,11 +32,8 @@
 				"company": "Annor - Boutique e-commerce",
 				"link": "https://annor-atelier.fr",
 				"tasks": [
-					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> conçue en 2 mois, avec catalogue, variantes et personnalisation, panier, comptes clients",
-					"<strong>Paiement</strong> : module <b>Payplug</b> développé sur mesure, cartes cadeaux envoyées par e-mail au bénéficiaire",
-					"<strong>Livraison</strong> : choix du point relais avec le plugin open source <b>Medusa</b> Mondial Relay, que j'ai fait évoluer vers l'API REST v2",
-					"<strong>Hébergement</strong> : conteneurs <b>Docker</b> avec <b>PostgreSQL</b> et stockage d'images S3 auto-hébergé",
-					"<strong>Maintenance</strong> : évolutions et mises à jour de <b>Medusa</b> et <b>Next.js</b>"
+					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> conçue en 2 mois, puis maintenue",
+					"<strong>Paiement et livraison</strong> : module <b>Payplug</b> sur mesure, cartes cadeaux, points relais Mondial Relay"
 				],
 				"stack": [],
 				"dateStart": "mai 2026",
@@ -48,21 +44,18 @@
 				"description": "",
 				"company": "Hopinnov - DevOps",
 				"tasks": [
-					"<strong>Migration</strong> : passage à une nouvelle architecture <b>Docker</b> sur des serveurs dédiés <b>OVH</b>, avec les adaptations logicielles nécessaires",
-					"<strong>Configuration</strong> : ajustements du proxy <b>Nginx</b> et de la configuration applicative (cookies, sécurité)",
-					"<strong>Support</strong> : résolution rapide de blocages techniques critiques"
+					"<strong>Infrastructure</strong> : migration <b>Docker</b> sur serveurs dédiés <b>OVH</b>, proxy <b>Nginx</b>, cookies et sécurité"
 				],
 				"stack": [],
 				"dateStart": "décembre 2025 (1 mois)",
 				"dateEnd": ""
 			},
 			{
-				"title": "Développement d'un SaaS MedTech/InsurTech facilitant les échanges entre patients, assurances et experts médicaux (2 développeurs + PO)",
+				"title": "Développement d'un SaaS MedTech/InsurTech entre patients, assurances et experts médicaux (2 développeurs + PO)",
 				"description": "",
 				"company": "Uptime - SaaS MedTech",
 				"tasks": [
-					"<strong>Développement</strong> : conception du SaaS avec <b>Node.js</b>, <b>Next.js</b> et <b>PostgreSQL</b>",
-					"<strong>DevOps</strong> : conteneurs <b>Docker</b> sur <b>Google Cloud Platform</b> (GCP)"
+					"<strong>Développement et DevOps</strong> : <b>Node.js</b>, <b>Next.js</b>, <b>PostgreSQL</b>, <b>Docker</b> sur <b>Google Cloud</b>"
 				],
 				"stack": [],
 				"dateStart": "juin 2025",
@@ -74,46 +67,26 @@
 				"company": "LaPetitePouzerie.fr - Site de réservation",
 				"link": "https://www.lapetitepouzerie.fr",
 				"tasks": [
-					"<strong>Analyse</strong> : recueil des besoins fonctionnels avec les hôtes",
-					"<strong>Design</strong> : intégration de la maquette <b>Figma</b> en collaboration avec une designer UX",
-					"<strong>Développement</strong> : site en <b>TypeScript</b>, <b>NestJS</b> et <b>Next.js</b>, conçu en 3 mois",
-					"<strong>Paiement</strong> : intégration de l'API <b>Stripe</b>, acompte ou solde selon la date du séjour, options",
-					"<strong>Réservations</strong> : calendrier des disponibilités avec vacances scolaires et back-office de suivi",
-					"<strong>Maintenance</strong> : évolutions, référencement, sécurité, accessibilité et tests"
+					"<strong>Développement</strong> : <b>NestJS</b> et <b>Next.js</b>, maquette <b>Figma</b>, conçu en 3 mois puis maintenu",
+					"<strong>Réservations</strong> : calendrier des disponibilités, paiement <b>Stripe</b> de l'acompte ou du solde",
+					"<strong>Maintenance</strong> : référencement, sécurité, accessibilité et tests"
 				],
 				"stack": [],
 				"dateStart": "mars 2024",
 				"dateEnd": "aujourd'hui"
-			},
-			{
-				"title": "Développement d'une application Android pour gérer les ouvertures de portes de laboratoire (en autonomie)",
-				"description": "",
-				"company": "Éric C., entrepreneur - Application mobile",
-				"tasks": [
-					"<strong>Développement</strong> : MVP en <b>TypeScript</b> et <b>React Native</b>",
-					"<strong>Analyse</strong> : discussions et démonstrations hebdomadaires pour définir les fonctionnalités du MVP",
-					"<strong>Communication</strong> : définition du protocole <b>Bluetooth</b> avec le développeur du terminal de contrôle"
-				],
-				"stack": [],
-				"dateStart": "octobre 2022 (1 mois)",
-				"dateEnd": ""
 			}
 		],
 		[
 			{
-				"title": "Création d'une plateforme communautaire dédiée aux jeux mobiles, en français, anglais et espagnol (en autonomie)",
+				"title": "Création d'une plateforme communautaire dédiée aux jeux mobiles, en 3 langues (en autonomie)",
 				"description": "",
 				"company": "Gamewisher.com - Fondateur & Développeur Fullstack",
 				"link": "https://www.gamewisher.com",
 				"tasks": [
 					"<strong>Audience</strong> : 12 500 jeux référencés, jusqu'à 2 900 visites par mois depuis Google",
-					"<strong>Back-end</strong> : API RESTful avec <b>Node.js</b>, <b>NestJS</b> et <b>MongoDB</b>",
-					"<strong>Front-end</strong> : site mobile first avec <b>React</b> et <b>Next.js</b>",
-					"<strong>Scraping</strong> : ajout et mise à jour automatiques des jeux depuis l'App Store et le Play Store",
-					"<strong>Abonnements Premium</strong> : paiement <b>Stripe</b>, forfaits et tarifs réglables depuis le back-office",
-					"<strong>Qualité</strong> : intégration continue avec <b>Vitest</b> et <b>GitHub Actions</b>, couverture de code de 80 %",
-					"<strong>Hébergement</strong> : déploiement continu en conteneurs <b>Docker</b> sur un VPS auto-hébergé avec <b>Coolify</b>",
-					"<strong>Contenu</strong> : rédaction de guides détaillés et d'articles sur les nouveautés"
+					"<strong>Développement</strong> : API <b>NestJS</b> et <b>MongoDB</b>, site <b>React</b> et <b>Next.js</b>, scraping de l'App Store et du Play Store",
+					"<strong>Abonnements Premium</strong> : paiement <b>Stripe</b>, forfaits réglables depuis le back-office",
+					"<strong>Qualité et hébergement</strong> : <b>Vitest</b> et <b>GitHub Actions</b> (80 % de couverture), <b>Docker</b> et <b>Coolify</b> sur un VPS"
 				],
 				"stack": [],
 				"dateStart": "novembre 2022",
@@ -122,16 +95,13 @@
 		],
 		[
 			{
-				"title": "Création d'un jeu multijoueur de culture générale où l'on dévoile mot par mot un article Wikipédia caché, intégré à l'écosystème Gamewisher (en autonomie)",
+				"title": "Jeu multijoueur où l'on dévoile mot par mot un article Wikipédia caché (en autonomie)",
 				"description": "",
 				"company": "Eruditor - Créateur & Développeur Fullstack",
 				"link": "https://eruditor.gamewisher.com",
 				"tasks": [
-					"<strong>Gameplay</strong> : salons rejoints par code, jouables sans compte, mode équipe, séries d'articles, minuteur et classement par points",
-					"<strong>Traitement du langage</strong> : formes fléchies (dictionnaire de 150 000 mots), proximité sémantique, nombres et fautes de frappe, en français, anglais et espagnol",
-					"<strong>Activité Discord</strong> : lancement du jeu dans un salon avec l'<b>Embedded App SDK</b>, partie commune à ses membres",
-					"<strong>Article du jour</strong> : le même pour tous les joueurs, avec tableau des scores et statistiques pour l'administration",
-					"<strong>Contenu</strong> : articles tirés de <b>Wikipédia</b> et <b>Wikidata</b> selon leur notoriété, par langue et par thème, avec un outil d'administration pour en retirer",
+					"<strong>Gameplay</strong> : salons par code, mode équipe, séries chronométrées, article du jour, aussi en activité <b>Discord</b>",
+					"<strong>Traitement du langage</strong> : formes fléchies, proximité sémantique et fautes de frappe, en 3 langues",
 					"<strong>Monétisation</strong> : parties limitées en gratuit, offre Illimité et encarts publicitaires <b>AdSense</b>"
 				],
 				"stack": [],
@@ -146,11 +116,7 @@
 				"company": "TAF Jeux Mobile - Créateur de contenu YouTube",
 				"link": "https://www.youtube.com/c/tafjeuxmobile",
 				"tasks": [
-					"<strong>Production</strong> : 150 vidéos de tests, guides et actualités (script, tournage, montage)",
-					"<strong>Organisation</strong> : calendrier éditorial hebdomadaire et mensuel",
-					"<strong>Optimisation</strong> : taux de clics (titres, descriptions, miniatures) et rétention (qualité du script)",
-					"<strong>Partenariats</strong> : vidéos sponsorisées avec des studios de jeux",
-					"<strong>Communauté</strong> : 2 000 abonnés et 320 000 vues en 2 ans, serveur Discord de 3 000 membres"
+					"<strong>Communauté</strong> : 150 vidéos, 2 000 abonnés, 320 000 vues, serveur Discord de 3 000 membres"
 				],
 				"stack": [],
 				"dateStart": "avril 2019",
@@ -159,54 +125,45 @@
 		],
 		[
 			{
-				"title": "Développement d'une application Android pour les conducteurs de bus du réseau danois (seul développeur, en lien avec l'équipe du back-office embarqué)",
+				"title": "Application Android pour les conducteurs de bus du réseau danois (seul développeur, en lien avec l'équipe du back-office embarqué)",
 				"description": "",
 				"company": "Thales - Développeur mobile",
 				"tasks": [
-					"<strong>Développement</strong> : conception intégrale de l'application en <b>React Native</b>",
 					"<strong>Fonctionnalités</strong> : géolocalisation et suivi des arrêts, vente de e-tickets, supervision des valideurs embarqués",
-					"<strong>Communication</strong> : protocoles d'échange avec les autres équipements via <b>MQTT</b>",
-					"<strong>Collaboration</strong> : définition de la refonte avec un Product Owner danois, <b>en anglais</b>"
+					"<strong>Développement</strong> : <b>React Native</b> et <b>MQTT</b>, avec un Product Owner danois, <b>en anglais</b>"
 				],
 				"stack": [],
 				"dateStart": 2017,
 				"dateEnd": "2018 (1 an)"
 			},
 			{
-				"title": "Développement d'un système de gestion des titres de transport, déployé chez de nombreux opérateurs à l'international (équipe de 10 personnes)",
+				"title": "Système de gestion des titres de transport déployé chez de nombreux opérateurs à l'international (équipe de 10 personnes)",
 				"description": "",
 				"company": "Développeur Fullstack",
 				"tasks": [
-					"<strong>Scrum master</strong> (3 mois) : animation des cérémonies, rédaction et revue des User Stories",
-					"<strong>Back-end</strong> : services RESTful en <b>Java Spring Boot</b>, base <b>PostgreSQL</b> et messages <b>RabbitMQ</b>",
-					"<strong>Front-end</strong> : portails utilisateurs en <b>Angular</b>",
-					"<strong>Qualité</strong> : tests unitaires et d'intégration avec <b>JUnit</b>, couverture de code de 80 %"
+					"<strong>Développement</strong> : <b>Java Spring Boot</b>, <b>PostgreSQL</b>, <b>RabbitMQ</b> et <b>Angular</b>, 80 % de couverture de tests",
+					"<strong>Scrum master</strong> (3 mois) : animation des cérémonies, rédaction et revue des User Stories"
 				],
 				"stack": [],
 				"dateStart": 2013,
 				"dateEnd": "2017 (4 ans)"
 			},
 			{
-				"title": "Développement du système billettique d'Auckland, NZ (équipe de 8 personnes)",
+				"title": "Système billettique d'Auckland, NZ, en <b>C#</b>, <b>ASP.NET</b> et <b>SQL Server</b> (équipe de 8 personnes)",
 				"description": "",
 				"company": "Ingénieur Fullstack",
 				"tasks": [
-					"<strong>Développement</strong> : back-office en <b>C#</b> et <b>ASP.NET</b> (paramétrage des équipements, supervision, cartes de transport)",
-					"<strong>Performances</strong> : optimisation du portail et des requêtes <b>Microsoft SQL Server</b>",
-					"<strong>Maintenance</strong> : correction de bugs"
+					"<strong>Performances</strong> : optimisation du portail et des requêtes <b>SQL Server</b> du back-office"
 				],
 				"stack": [],
 				"dateStart": 2010,
 				"dateEnd": "2013 (3 ans)"
 			},
 			{
-				"title": "Développement d'un logiciel de paramétrage du système pour les opérateurs de transport (alternance)",
+				"title": "Logiciel de paramétrage pour les opérateurs de transport, migré de <b>C#</b>/<b>WPF</b> vers <b>ASP.NET</b> (alternance)",
 				"description": "",
 				"company": "Développeur (alternance de Master)",
-				"tasks": [
-					"<strong>Migration</strong> : passage d'une application <b>C#</b> et <b>WPF</b> à une version web en <b>ASP.NET</b>",
-					"<strong>Interface</strong> : contrôles graphiques adaptés aux besoins fonctionnels des utilisateurs"
-				],
+				"tasks": [],
 				"stack": [],
 				"dateStart": 2009,
 				"dateEnd": "2010 (1 an)"
@@ -214,13 +171,10 @@
 		],
 		[
 			{
-				"title": "Création d'une société d'achat et de vente de voitures miniatures (en autonomie)",
+				"title": "Société de vente de voitures miniatures en ligne, sur <b>Magento</b> et <b>MySQL</b> (en autonomie)",
 				"description": "",
 				"company": "Gaminiature - Fondateur",
-				"tasks": [
-					"<strong>E-commerce</strong> : boutique en ligne avec <b>Magento</b> et <b>MySQL</b>",
-					"<strong>Vente</strong> : achats, ventes aux enchères, expéditions et référencement"
-				],
+				"tasks": [],
 				"stack": [],
 				"dateStart": "avril 2008",
 				"dateEnd": "novembre 2009 (1 an 8 mois)"
@@ -279,22 +233,10 @@
 			"subtitle": "GitHub Actions, Coolify, Google Cloud, serveurs dédiés"
 		},
 		{
-			"type": "hard",
-			"icon": "en",
-			"name": "Anglais professionnel courant",
-			"subtitle": "Collaboration en anglais avec un Product Owner danois"
-		},
-		{
 			"type": "soft",
 			"icon": "autonomie",
 			"name": "Autonomie de bout en bout",
 			"subtitle": "Je conçois, livre et maintiens seul des produits en production"
-		},
-		{
-			"type": "soft",
-			"icon": "brain",
-			"name": "Sens du produit",
-			"subtitle": "Analyse des besoins avec les clients, attention à l'UX et au référencement"
 		},
 		{
 			"type": "soft",
@@ -310,9 +252,9 @@
 		},
 		{
 			"type": "soft",
-			"icon": "communication",
-			"name": "Communication",
-			"subtitle": "150 vidéos YouTube, communauté Discord de 3 000 membres"
+			"icon": "en",
+			"name": "Anglais professionnel courant",
+			"subtitle": "Collaboration en anglais avec un Product Owner danois"
 		}
 	]
 }
