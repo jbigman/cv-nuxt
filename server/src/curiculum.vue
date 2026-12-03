@@ -1,21 +1,22 @@
 <script setup lang="ts">
 
 import Block from './block.vue'
-import cv from './data/latest-fr.json'
+import defaultCv from './data/latest-fr.json'
 import Formation from './formation.vue'
 import Header from './header.vue'
 import Skill from './skill.vue'
-import { ISkill } from './interfaces/ISkill.js'
+import type { ISkill } from './interfaces/ISkill.js'
 import type { ICuriculum } from './interfaces/ICuriculum.js'
 import Experiences from './experiences.vue'
 
-const _typedCV = cv as ICuriculum
+const props = defineProps<{ cv?: ICuriculum }>()
+const _typedCV = (props.cv ?? defaultCv) as ICuriculum
 </script>
 
 <template>
   <div class="body">
     <div>
-      <Header/>
+      <Header :cv="_typedCV"/>
       <div class="content">
         <div class='skills'>
           <div style="flex: 1">   
@@ -33,14 +34,14 @@ const _typedCV = cv as ICuriculum
             </Block>
           </div>
         </div>
-        <Block title='Experience'>
+        <Block title='Expériences'>
           <template #details>
             <Experiences v-for="expArray in _typedCV.experiences" :data="expArray" ></Experiences>
           </template> 
         </Block>   
-        <Block title='Education'>
+        <Block title='Formation'>
           <template #details>
-            <div v-for="exp in cv.formations"> 
+            <div v-for="exp in _typedCV.formations"> 
               <Formation :exp="exp" />
             </div>
           </template> 

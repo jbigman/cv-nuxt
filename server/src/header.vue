@@ -1,6 +1,9 @@
 
 <script setup lang="ts">
-import cv from './data/latest-fr.json'
+import defaultCv from './data/latest-fr.json'
+import type { ICuriculum } from './interfaces/ICuriculum.js'
+const props = defineProps<{ cv?: ICuriculum }>()
+const cv = props.cv ?? (defaultCv as ICuriculum)
 import networkData from './data/network.json'
 import NetWork from './network.vue'
 import InfoElement from './InfoElement.vue';
@@ -10,7 +13,7 @@ import InfoElement from './InfoElement.vue';
   <div class="header">
     <NetWork :data="networkData"/>
     <div class="left-column">
-      <img src="/assets/img/avatar.png" alt="Profil picture" />
+      <img src="/assets/img/avatar.png" alt="Photo de profil" />
       <h1 class="title"> {{cv.firstName}} {{cv.lastName}}</h1>
     </div>
     <div class="right-column">
@@ -45,6 +48,7 @@ import InfoElement from './InfoElement.vue';
         </InfoElement>
       </div>
       <h2 class="title">{{cv.title}}</h2>
+      <p v-if="cv.objective" class="objective">{{cv.objective}}</p>
       <ul>
         <li v-for="punchline in cv.punchLines" style="line-height: 20px">{{punchline}}</li>
       </ul>
@@ -125,6 +129,11 @@ ul {
   h2 {
     font-size: 26px;
     color: $highlight;
+  }
+  .objective {
+    margin: 0;
+    font-size: 15px;
+    font-style: italic;
   }
   
 }

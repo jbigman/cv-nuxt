@@ -7,7 +7,11 @@ export interface ICuriculum {
   address?: string
   email?: string
   phone?: string
-	title: string,
+  title: string
+  objective?: string
+  punchLines?: string[]
+  description?: string
+  linkedinUrl?: string
   githubUrl?: string
   stackOverFlowUrl?: string
   drivingLicence?: string

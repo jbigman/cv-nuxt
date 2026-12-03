@@ -12,6 +12,9 @@ import GithubIcon  from './icons/GithubIcon.vue'
 import DiscordIcon  from './icons/DiscordIcon.vue'
 import NuxtIcon from './icons/NuxtIcon.vue'
 import EnglishIcon from './icons/EnglishIcon.vue'
+import DockerIcon from './icons/DockerIcon.vue'
+import TeamIcon from './icons/TeamIcon.vue'
+import CommunicationIcon from './icons/CommunicationIcon.vue'
 
 defineProps<{
   name: string
@@ -25,6 +28,9 @@ defineProps<{
   <EnglishIcon v-else-if="name === 'en'" class="icon" :size="42"/>
   <ReactIcon v-else-if="name === 'react'" class="icon" :size="42"/>
   <NuxtIcon v-else-if="name === 'nuxt'" class="icon" :size="42"/>
+  <DockerIcon v-else-if="name === 'docker'" class="icon" :size="42"/>
+  <TeamIcon v-else-if="name === 'team'" class="icon legend" :size="30"/>
+  <CommunicationIcon v-else-if="name === 'communication'" class="icon legend" :size="30"/>
   <AutonomieIcon v-else-if="name === 'autonomie'" class="icon legend" :size="30"/>
   <FireFighterIcon v-else-if="name === 'fire'" class="icon legend"  :size="30"/>
   <BrainIcon v-else-if="name === 'brain'" class="icon legend" :size="30"/>

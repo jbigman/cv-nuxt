@@ -8,23 +8,15 @@ defineProps<{
 </script>
 
 <template>
-  <div v-if="data.length > 1" class="pagebreak"> </div>
   <div v-if="data && data.length > 0" class="experiences">
-    <Experience v-for="elem in data" :exp="elem" />
+    <div v-for="elem in data" class="entry">
+      <Experience :exp="elem" />
+    </div>
   </div>
 </template>
 
 <style lang="scss" scoped>
-.pagebreak {
-  display: none;
-}
 
-@media print {
-  .pagebreak {
-    display: block;
-    page-break-before: always;
-  }
-}
 
 .experiences {
   display: flex;
@@ -32,6 +24,19 @@ defineProps<{
 
   background-color: $background-color-light;
   padding: calc($main-padding / 2) $main-padding;
+}
+
+// Un poste ne se coupe pas entre deux pages à l'impression
+.entry {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+// Plusieurs postes dans un même bloc : séparés par un filet
+.entry + .entry {
+  margin-top: calc($main-padding / 2);
+  padding-top: calc($main-padding / 2);
+  border-top: 1px solid #dcdcdc;
 }
 
 @media screen and (max-width: 768px) {

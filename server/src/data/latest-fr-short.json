@@ -1,0 +1,255 @@
+{
+	"lastName": "GAMBIN",
+	"firstName": "Jérémie",
+	"address": "Rennes, Nantes ou télétravail",
+	"email": "jeremie.gambin@gmail.com",
+	"phone": "06.24.89.44.49",
+	"title": "Développeur Fullstack Sénior",
+	"punchLines": [
+		"+15 ans d'expérience en développement Fullstack",
+		"Expertise en TypeScript, Node.js, NestJS, React et Next.js",
+		"Produits conçus, livrés et maintenus de bout en bout"
+	],
+	"stackOverFlowUrl": "https://stackoverflow.com/users/2988788",
+	"drivingLicence": "Permis de conduire B",
+	"githubUrl": "https://github.com/jbigman",
+	"linkedinUrl": "https://www.linkedin.com/in/jeremiegambin/",
+	"description": "Développeur fullstack expérimenté en applications web et mobiles, spécialisé en TypeScript, Node.js et React. Je conçois, développe, déploie et maintiens des produits complets : la plateforme communautaire Gamewisher.com et son jeu multijoueur Eruditor, le site de réservation avec paiement en ligne LaPetitePouzerie.fr, et la boutique en ligne d'Annor, un atelier de petite maroquinerie.",
+	"experiences": [
+		[
+			{
+				"title": "Missions pour une startup, une agence web et des TPE : conception, développement, mise en production et maintenance",
+				"description": "",
+				"company": "Développeur Fullstack indépendant",
+				"tasks": [],
+				"stack": [],
+				"dateStart": "octobre 2022",
+				"dateEnd": "aujourd'hui"
+			},
+			{
+				"title": "Conception de la boutique en ligne d'un atelier de petite maroquinerie (en autonomie)",
+				"description": "",
+				"company": "Annor - Boutique e-commerce",
+				"link": "https://annor-atelier.fr",
+				"tasks": [
+					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> conçue en 2 mois, puis maintenue",
+					"<strong>Paiement et livraison</strong> : module <b>Payplug</b> sur mesure, cartes cadeaux, points relais Mondial Relay"
+				],
+				"stack": [],
+				"dateStart": "mai 2026",
+				"dateEnd": "aujourd'hui"
+			},
+			{
+				"title": "Maintenance de l'infrastructure des sites web des clients d'Hopinnov, dont le Low-tech Lab (intervention ponctuelle)",
+				"description": "",
+				"company": "Hopinnov - DevOps",
+				"tasks": [
+					"<strong>Infrastructure</strong> : migration <b>Docker</b> sur serveurs dédiés <b>OVH</b>, proxy <b>Nginx</b>, cookies et sécurité"
+				],
+				"stack": [],
+				"dateStart": "décembre 2025 (1 mois)",
+				"dateEnd": ""
+			},
+			{
+				"title": "Développement d'un SaaS MedTech/InsurTech entre patients, assurances et experts médicaux (2 développeurs + PO)",
+				"description": "",
+				"company": "Uptime - SaaS MedTech",
+				"tasks": [
+					"<strong>Développement et DevOps</strong> : <b>Node.js</b>, <b>Next.js</b>, <b>PostgreSQL</b>, <b>Docker</b> sur <b>Google Cloud</b>"
+				],
+				"stack": [],
+				"dateStart": "juin 2025",
+				"dateEnd": "octobre 2025 (5 mois)"
+			},
+			{
+				"title": "Conception du site de réservation d'un gîte (en collaboration avec une designer UX)",
+				"description": "",
+				"company": "LaPetitePouzerie.fr - Site de réservation",
+				"link": "https://www.lapetitepouzerie.fr",
+				"tasks": [
+					"<strong>Développement</strong> : <b>NestJS</b> et <b>Next.js</b>, maquette <b>Figma</b>, conçu en 3 mois puis maintenu",
+					"<strong>Réservations</strong> : calendrier des disponibilités, paiement <b>Stripe</b> de l'acompte ou du solde"
+				],
+				"stack": [],
+				"dateStart": "mars 2024",
+				"dateEnd": "aujourd'hui"
+			}
+		],
+		[
+			{
+				"title": "Création d'une plateforme communautaire dédiée aux jeux mobiles, en 3 langues (en autonomie)",
+				"description": "",
+				"company": "Gamewisher.com - Fondateur & Développeur Fullstack",
+				"link": "https://www.gamewisher.com",
+				"tasks": [
+					"<strong>Audience</strong> : 12 500 jeux référencés, jusqu'à 2 900 visites par mois depuis Google",
+					"<strong>Développement</strong> : API <b>NestJS</b> et <b>MongoDB</b>, site <b>React</b> et <b>Next.js</b>, scraping de l'App Store et du Play Store",
+					"<strong>Abonnements Premium</strong> : paiement <b>Stripe</b>, forfaits réglables depuis le back-office",
+					"<strong>Qualité et hébergement</strong> : <b>Vitest</b> et <b>GitHub Actions</b> (80 % de couverture), <b>Docker</b> et <b>Coolify</b> sur un VPS"
+				],
+				"stack": [],
+				"dateStart": "novembre 2022",
+				"dateEnd": "aujourd'hui"
+			}
+		],
+		[
+			{
+				"title": "Jeu multijoueur où l'on dévoile mot par mot un article Wikipédia caché (en autonomie)",
+				"description": "",
+				"company": "Eruditor - Créateur & Développeur Fullstack",
+				"link": "https://eruditor.gamewisher.com",
+				"tasks": [
+					"<strong>Gameplay</strong> : salons par code, mode équipe, séries chronométrées, article du jour, aussi en activité <b>Discord</b>",
+					"<strong>Traitement du langage</strong> : formes fléchies, proximité sémantique et fautes de frappe, en 3 langues"
+				],
+				"stack": [],
+				"dateStart": "novembre 2026",
+				"dateEnd": "aujourd'hui"
+			}
+		],
+		[
+			{
+				"title": "Création et animation d'une chaîne YouTube dédiée aux jeux mobiles (en autonomie)",
+				"description": "",
+				"company": "TAF Jeux Mobile - Créateur de contenu YouTube",
+				"link": "https://www.youtube.com/c/tafjeuxmobile",
+				"tasks": [
+					"<strong>Communauté</strong> : 150 vidéos, 2 000 abonnés, 320 000 vues, serveur Discord de 3 000 membres"
+				],
+				"stack": [],
+				"dateStart": "avril 2019",
+				"dateEnd": "octobre 2022 (3 ans 7 mois)"
+			}
+		],
+		[
+			{
+				"title": "Application Android pour les conducteurs de bus du réseau danois (seul développeur, en lien avec l'équipe du back-office embarqué)",
+				"description": "",
+				"company": "Thales - Développeur mobile",
+				"tasks": [
+					"<strong>Développement</strong> : <b>React Native</b> et <b>MQTT</b>, avec un Product Owner danois, <b>en anglais</b>"
+				],
+				"stack": [],
+				"dateStart": 2017,
+				"dateEnd": "2018 (1 an)"
+			},
+			{
+				"title": "Système de gestion des titres de transport déployé chez de nombreux opérateurs à l'international (équipe de 10 personnes)",
+				"description": "",
+				"company": "Développeur Fullstack",
+				"tasks": [
+					"<strong>Développement</strong> : <b>Java Spring Boot</b>, <b>PostgreSQL</b>, <b>RabbitMQ</b> et <b>Angular</b>, 80 % de couverture de tests",
+					"<strong>Scrum master</strong> (3 mois) : animation des cérémonies, rédaction et revue des User Stories"
+				],
+				"stack": [],
+				"dateStart": 2013,
+				"dateEnd": "2017 (4 ans)"
+			},
+			{
+				"title": "Système billettique d'Auckland, NZ, en <b>C#</b>, <b>ASP.NET</b> et <b>SQL Server</b> (équipe de 8 personnes)",
+				"description": "",
+				"company": "Ingénieur Fullstack",
+				"tasks": [],
+				"stack": [],
+				"dateStart": 2010,
+				"dateEnd": "2013 (3 ans)"
+			},
+			{
+				"title": "Logiciel de paramétrage pour les opérateurs de transport, migré de <b>C#</b>/<b>WPF</b> vers <b>ASP.NET</b> (alternance)",
+				"description": "",
+				"company": "Développeur (alternance de Master)",
+				"tasks": [],
+				"stack": [],
+				"dateStart": 2009,
+				"dateEnd": "2010 (1 an)"
+			}
+		],
+		[
+			{
+				"title": "Société de vente de voitures miniatures en ligne, sur <b>Magento</b> et <b>MySQL</b> (en autonomie)",
+				"description": "",
+				"company": "Gaminiature - Fondateur",
+				"tasks": [],
+				"stack": [],
+				"dateStart": "avril 2008",
+				"dateEnd": "novembre 2009 (1 an 8 mois)"
+			}
+		]
+	],
+	"formations": [
+		{
+			"title": "Ergonomie et UX des logiciels",
+			"company": "Ludotic, Paris",
+			"tasks": [],
+			"stack": [],
+			"dateEnd": 2014
+		},
+		{
+			"title": "Master en Ingénierie de Développement Logiciel et Systèmes",
+			"company": "CFA AFTI, Orsay",
+			"tasks": [],
+			"stack": [],
+			"dateEnd": 2010
+		},
+		{
+			"title": "Licence en Informatique",
+			"description": "",
+			"company": "Université Paris Sorbonne",
+			"duration": "",
+			"tasks": [],
+			"stack": [],
+			"dateEnd": 2008
+		}
+	],
+	"skills": [
+		{
+			"type": "hard",
+			"icon": "ts",
+			"name": "TypeScript et JavaScript",
+			"subtitle": "Certification CodinGame",
+			"link": "https://www.codingame.com/certification/nxSxPg_AI-hssnpcSACqag"
+		},
+		{
+			"type": "hard",
+			"icon": "react",
+			"name": "React — Next.js",
+			"subtitle": "Sites mobile first, multilingues et optimisés pour le référencement"
+		},
+		{
+			"type": "hard",
+			"icon": "node",
+			"name": "Node.js — NestJS",
+			"subtitle": "API REST, MongoDB, PostgreSQL, paiement Stripe"
+		},
+		{
+			"type": "hard",
+			"icon": "docker",
+			"name": "Docker — CI/CD",
+			"subtitle": "GitHub Actions, Coolify, Google Cloud, serveurs dédiés"
+		},
+		{
+			"type": "soft",
+			"icon": "autonomie",
+			"name": "Autonomie de bout en bout",
+			"subtitle": "Je conçois, livre et maintiens seul des produits en production"
+		},
+		{
+			"type": "soft",
+			"icon": "team",
+			"name": "Travail en équipe",
+			"subtitle": "Équipe Scrum de 10 personnes, dont 3 mois comme Scrum Master, collaboration avec PO et designers UX"
+		},
+		{
+			"type": "soft",
+			"icon": "fire",
+			"name": "Rigueur et qualité",
+			"subtitle": "Tests automatisés et intégration continue sur tous mes projets"
+		},
+		{
+			"type": "soft",
+			"icon": "en",
+			"name": "Anglais professionnel courant",
+			"subtitle": "Collaboration en anglais avec un Product Owner danois"
+		}
+	]
+}

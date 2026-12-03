@@ -38,6 +38,12 @@ defineProps<{
   .details {
     width: calc(100% - 60px);
   }
+
+  // Place pour deux lignes de sous-titre : tous les encarts ont la même hauteur
+  .subtitle {
+    line-height: 1.25;
+    min-height: 2.5em;
+  }
 }
 
 .icon {
