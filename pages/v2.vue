@@ -1,12 +1,11 @@
 <script setup lang="ts">
+// Ancienne adresse de la version ciblée : affiche désormais le CV principal
 import Curiculum from '../server/src/curiculum.vue';
-import cvV2 from '../server/src/data/latest-fr-v2.json'
-import type { ICuriculum } from '../server/src/interfaces/ICuriculum'
 </script>
 
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <Curiculum :cv="(cvV2 as ICuriculum)" />
+    <Curiculum />
   </div>
 </template>

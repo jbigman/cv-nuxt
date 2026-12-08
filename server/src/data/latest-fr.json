@@ -1,7 +1,7 @@
 {
 	"lastName": "GAMBIN",
 	"firstName": "Jérémie",
-	"address": "Rennes, Nantes ou télétravail",
+	"address": "Rennes (± 1 h) ou télétravail",
 	"email": "jeremie.gambin@gmail.com",
 	"phone": "06.24.89.44.49",
 	"title": "Développeur Fullstack Sénior",
@@ -18,21 +18,22 @@
 	"experiences": [
 		[
 			{
-				"title": "Missions pour une startup, une agence web et des TPE : conception, développement, mise en production et maintenance",
+				"title": "Conception, développement, mise en production et maintenance pour différents clients",
 				"description": "",
-				"company": "Développeur Fullstack indépendant",
+				"company": "Développeur Fullstack indépendant / freelance",
 				"tasks": [],
 				"stack": [],
 				"dateStart": "2024",
-				"dateEnd": "aujourd'hui"
+				"dateEnd": "aujourd'hui",
+				"group": true
 			},
 			{
-				"title": "Conception de la boutique en ligne d'un atelier de petite maroquinerie (en autonomie)",
+				"title": "Conception de la boutique en ligne d'un atelier de petite maroquinerie",
 				"description": "",
-				"company": "Annor - Boutique e-commerce",
+				"company": "Annor - Boutique e-commerce (en autonomie)",
 				"link": "https://annor-atelier.fr",
 				"tasks": [
-					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> en <b>TypeScript</b>, conçue en 2 mois, puis maintenance ponctuelle",
+					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> en <b>TypeScript</b>",
 					"<strong>Paiement et livraison</strong> : module <b>Payplug</b> sur mesure, cartes cadeaux, points relais Mondial Relay"
 				],
 				"stack": [],
@@ -40,9 +41,9 @@
 				"dateEnd": ""
 			},
 			{
-				"title": "Maintenance de l'infrastructure des sites web des clients d'Hopinnov, dont le Low-tech Lab (intervention ponctuelle)",
+				"title": "Maintenance de l'infrastructure des sites web des clients d'Hopinnov",
 				"description": "",
-				"company": "Hopinnov - DevOps",
+				"company": "Hopinnov - DevOps (3 développeurs)",
 				"tasks": [
 					"<strong>Infrastructure</strong> : migration <b>Docker</b> sur serveurs dédiés <b>OVH</b>, proxy <b>Nginx</b>, cookies et sécurité"
 				],
@@ -51,9 +52,9 @@
 				"dateEnd": ""
 			},
 			{
-				"title": "Développement d'un SaaS MedTech/InsurTech entre patients, assurances et experts médicaux (2 développeurs + PO)",
+				"title": "Développement d'un SaaS MedTech/InsurTech entre patients, assurances et experts médicaux",
 				"description": "",
-				"company": "Uptime - SaaS MedTech",
+				"company": "Uptime - SaaS MedTech (2 développeurs + PO)",
 				"tasks": [
 					"<strong>Développement et DevOps</strong> : <b>TypeScript</b>, <b>Node.js</b>, <b>Next.js</b>, <b>PostgreSQL</b>, <b>Docker</b> sur <b>Google Cloud</b>"
 				],
@@ -62,12 +63,12 @@
 				"dateEnd": "octobre 2025 (5 mois)"
 			},
 			{
-				"title": "Conception du site de réservation d'un gîte (en collaboration avec une designer UX)",
+				"title": "Conception du site de réservation d'un gîte",
 				"description": "",
-				"company": "LaPetitePouzerie.fr - Site de réservation",
+				"company": "LaPetitePouzerie.fr - Site de réservation (avec une designer UX)",
 				"link": "https://www.lapetitepouzerie.fr",
 				"tasks": [
-					"<strong>Développement</strong> : <b>NestJS</b> et <b>Next.js</b> en <b>TypeScript</b>, maquette <b>Figma</b>, conçu en 2 mois, puis maintenance ponctuelle",
+					"<strong>Développement</strong> : <b>NestJS</b> et <b>Next.js</b> en <b>TypeScript</b>, maquette <b>Figma</b>",
 					"<strong>Réservations</strong> : calendrier des disponibilités, paiement <b>Stripe</b> de l'acompte ou du solde",
 					"<strong>Maintenance</strong> : référencement, sécurité, accessibilité et tests"
 				],
@@ -78,7 +79,7 @@
 		],
 		[
 			{
-				"title": "Création d'une plateforme communautaire dédiée aux jeux mobiles, en 3 langues (en autonomie)",
+				"title": "Création d'une plateforme communautaire dédiée aux jeux mobiles, en 3 langues",
 				"description": "",
 				"company": "Gamewisher.com - Fondateur & Développeur Fullstack",
 				"link": "https://www.gamewisher.com",
@@ -86,23 +87,25 @@
 					"<strong>Audience</strong> : 12 500 jeux référencés, jusqu'à 2 900 visites par mois depuis Google",
 					"<strong>Développement</strong> : <b>TypeScript</b> de bout en bout, API <b>NestJS</b> et <b>MongoDB</b>, site <b>React</b> et <b>Next.js</b>, scraping des stores",
 					"<strong>Abonnements Premium</strong> : paiement <b>Stripe</b>, forfaits réglables depuis le back-office",
-					"<strong>Qualité et hébergement</strong> : <b>Vitest</b> et <b>GitHub Actions</b> (80 % de couverture), <b>Docker</b> et <b>Coolify</b> sur un VPS"
+					"<strong>Qualité et hébergement</strong> : <b>Vitest</b> et <b>GitHub Actions</b> (80 % de couverture), <b>Docker</b> et <b>Coolify</b> sur un VPS",
+					"<strong>Outillage IA</strong> (depuis fin 2026) : développement avec <b>Claude Code</b>, skills sur mesure pour l'exploitation en production"
 				],
 				"stack": [],
 				"dateStart": "2022",
-				"dateEnd": "aujourd'hui"
+				"dateEnd": "aujourd'hui",
+				"pageBreakBefore": true
 			}
 		],
 		[
 			{
-				"title": "Jeu multijoueur où l'on dévoile mot par mot un article Wikipédia caché (en autonomie)",
+				"title": "Jeu multijoueur où l'on dévoile mot par mot un article Wikipédia caché",
 				"description": "",
 				"company": "Eruditor - Créateur & Développeur Fullstack",
 				"link": "https://eruditor.gamewisher.com",
 				"tasks": [
 					"<strong>Gameplay</strong> : salons par code, mode équipe, séries chronométrées, article du jour, aussi en activité <b>Discord</b>",
-					"<strong>Traitement du langage</strong> : formes fléchies, proximité sémantique et fautes de frappe, en 3 langues",
-					"<strong>Monétisation</strong> : parties limitées en gratuit, offre Illimité et encarts publicitaires <b>AdSense</b>"
+					"<strong>Monétisation</strong> : parties limitées en gratuit, offre Illimité et encarts publicitaires <b>AdSense</b>",
+					"<strong>Développement avec l'IA</strong> : livré en <b>TypeScript</b> avec <b>Claude Code</b>, du cadrage à la prod (multijoueur, succès, classements)"
 				],
 				"stack": [],
 				"dateStart": "novembre 2026",
@@ -111,13 +114,11 @@
 		],
 		[
 			{
-				"title": "Création et animation d'une chaîne YouTube dédiée aux jeux mobiles (en autonomie)",
+				"title": "",
 				"description": "",
-				"company": "TAF Jeux Mobile - Créateur de contenu YouTube",
+				"company": "Créateur de contenu « TAF Jeux Mobile » : 150 vidéos, 500 h de live, près de 4 000 abonnés",
 				"link": "https://www.youtube.com/c/tafjeuxmobile",
-				"tasks": [
-					"<strong>Communauté</strong> : 150 vidéos, 2 000 abonnés, 320 000 vues, serveur Discord de 3 000 membres"
-				],
+				"tasks": [],
 				"stack": [],
 				"dateStart": "2019",
 				"dateEnd": "2022 (3 ans)"
@@ -125,9 +126,19 @@
 		],
 		[
 			{
-				"title": "Application Android pour les conducteurs de bus du réseau danois (seul développeur, en lien avec l'équipe du back-office embarqué)",
+				"title": "Systèmes billettiques pour les opérateurs de transport à l'international (Danemark, Nouvelle-Zélande)",
 				"description": "",
-				"company": "Thales - Développeur mobile",
+				"company": "Thales - Développeur Fullstack / Mobile",
+				"tasks": [],
+				"stack": [],
+				"dateStart": "2008",
+				"dateEnd": "2018 (10 ans)",
+				"group": true
+			},
+			{
+				"title": "Application Android pour les conducteurs de bus du réseau danois (en lien avec l'équipe du back-office embarqué)",
+				"description": "",
+				"company": "Développeur mobile (seul développeur)",
 				"tasks": [
 					"<strong>Fonctionnalités</strong> : géolocalisation et suivi des arrêts, vente de e-tickets, supervision des valideurs embarqués",
 					"<strong>Développement</strong> : <b>React Native</b> en <b>TypeScript</b> et <b>MQTT</b>, avec un Product Owner danois, <b>en anglais</b>"
@@ -137,21 +148,21 @@
 				"dateEnd": "2018 (1 an)"
 			},
 			{
-				"title": "Système de gestion des titres de transport déployé chez de nombreux opérateurs à l'international (équipe de 10 personnes)",
+				"title": "Système de gestion des titres de transport déployé chez de nombreux opérateurs à l'international",
 				"description": "",
-				"company": "Développeur Fullstack",
+				"company": "Développeur Fullstack (équipe de 10)",
 				"tasks": [
 					"<strong>Développement</strong> : <b>Java Spring Boot</b>, <b>PostgreSQL</b>, <b>RabbitMQ</b> et <b>Angular</b>, 80 % de couverture de tests",
-					"<strong>Scrum master</strong> (3 mois) : animation des cérémonies, rédaction et revue des User Stories"
+					"<strong>Scrum master</strong> (3 mois) : animation des cérémonies, rédaction et revue des User Stories sous <b>Jira</b>"
 				],
 				"stack": [],
 				"dateStart": 2013,
 				"dateEnd": "2017 (4 ans)"
 			},
 			{
-				"title": "Système billettique d'Auckland, NZ, en <b>C#</b>, <b>ASP.NET</b> et <b>SQL Server</b> (équipe de 8 personnes)",
+				"title": "Système billettique d'Auckland, NZ, en <b>C#</b>, <b>ASP.NET</b> et <b>SQL Server</b>",
 				"description": "",
-				"company": "Ingénieur Fullstack",
+				"company": "Développeur Fullstack (équipe de 8)",
 				"tasks": [
 					"<strong>Performances</strong> : optimisation du portail et des requêtes <b>SQL Server</b> du back-office"
 				],
@@ -160,24 +171,13 @@
 				"dateEnd": "2013 (3 ans)"
 			},
 			{
-				"title": "Logiciel de paramétrage pour les opérateurs de transport, migré de <b>C#</b>/<b>WPF</b> vers <b>ASP.NET</b> (alternance)",
+				"title": "Logiciel de paramétrage pour les opérateurs de transport, migré de <b>C#</b>/<b>WPF</b> vers <b>ASP.NET</b>",
 				"description": "",
-				"company": "Développeur (alternance de Master)",
+				"company": "Développeur logiciel (alternance, équipe de 3 personnes)",
 				"tasks": [],
 				"stack": [],
-				"dateStart": 2009,
-				"dateEnd": "2010 (1 an)"
-			}
-		],
-		[
-			{
-				"title": "Société de vente de voitures miniatures en ligne, sur <b>Magento</b> et <b>MySQL</b> (en autonomie)",
-				"description": "",
-				"company": "Gaminiature - Fondateur",
-				"tasks": [],
-				"stack": [],
-				"dateStart": "2008",
-				"dateEnd": "2009 (1 an)"
+				"dateStart": 2008,
+				"dateEnd": "2010 (2 ans)"
 			}
 		]
 	],
@@ -236,13 +236,13 @@
 			"type": "soft",
 			"icon": "autonomie",
 			"name": "Autonomie de bout en bout",
-			"subtitle": "Je conçois, livre et maintiens seul des produits en production"
+			"subtitle": "Je conçois, livre et maintiens des produits en production"
 		},
 		{
 			"type": "soft",
 			"icon": "team",
 			"name": "Travail en équipe",
-			"subtitle": "Équipe Scrum de 10 personnes, dont 3 mois comme Scrum Master, collaboration avec PO et designers UX"
+			"subtitle": "Équipe Scrum de 10 personnes, collaboration avec PO et designers UX"
 		},
 		{
 			"type": "soft",
@@ -256,5 +256,6 @@
 			"name": "Anglais professionnel courant",
 			"subtitle": "Collaboration en anglais avec un Product Owner danois"
 		}
-	]
+	],
+	"objective": "Disponible à partir de janvier 2027"
 }
