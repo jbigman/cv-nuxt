@@ -26,8 +26,9 @@ defineProps<{
     </span>
   </div>
   
-  <div class='row txt-small'>
-    <span v-if=" exp.dateStart && exp.dateEnd">De {{exp.dateStart}}&nbsp;à&nbsp;{{exp.dateEnd}}</span>
+  <div class='row txt-small dates'>
+    <span v-if="exp.dateStart && exp.dateEnd === 'aujourd\'hui'">Depuis {{exp.dateStart}}</span>
+    <span v-else-if=" exp.dateStart && exp.dateEnd">De&nbsp;{{exp.dateStart}}&nbsp;à&nbsp;{{exp.dateEnd}}</span>
     <span v-else-if="exp.dateStart">{{ exp.dateStart }}</span>
     <span v-else-if="exp.dateEnd">{{ exp.dateEnd }}</span>
   </div>
@@ -60,6 +61,12 @@ defineProps<{
 .subtitle {
   display: flex;
   justify-content: space-between;
+}
+
+// Les dates restent sur une seule ligne
+.dates {
+  white-space: nowrap;
+  margin-left: 1em;
 }
 
 .company {

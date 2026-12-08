@@ -8,4 +8,8 @@ export interface IExperience {
   stack?: string[]
   dateStart?: number | string
   dateEnd?: number | string
+  // En-tête d'un groupe : les postes suivants du bloc sont décalés
+  group?: boolean
+  // À l'impression, ce bloc commence une nouvelle page
+  pageBreakBefore?: boolean
 }

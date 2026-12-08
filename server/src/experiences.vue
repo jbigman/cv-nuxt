@@ -8,8 +8,8 @@ defineProps<{
 </script>
 
 <template>
-  <div v-if="data && data.length > 0" class="experiences">
-    <div v-for="elem in data" class="entry">
+  <div v-if="data && data.length > 0" class="experiences" :class="{ 'page-break': data[0]?.pageBreakBefore }">
+    <div v-for="(elem, i) in data" class="entry" :class="{ sub: i > 0 && data[0]?.group }">
       <Experience :exp="elem" />
     </div>
   </div>
@@ -26,6 +26,12 @@ defineProps<{
   padding: calc($main-padding / 2) $main-padding;
 }
 
+// Saut de page forcé avant ce bloc à l'impression
+.page-break {
+  break-before: page;
+  page-break-before: always;
+}
+
 // Un poste ne se coupe pas entre deux pages à l'impression
 .entry {
   break-inside: avoid;
@@ -37,6 +43,11 @@ defineProps<{
   margin-top: calc($main-padding / 2);
   padding-top: calc($main-padding / 2);
   border-top: 1px solid #dcdcdc;
+}
+
+// Missions rattachées à un en-tête de groupe : décalées vers la droite
+.entry.sub {
+  margin-left: $main-padding;
 }
 
 @media screen and (max-width: 768px) {

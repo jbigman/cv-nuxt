@@ -23,7 +23,7 @@
 				"company": "Développeur Fullstack indépendant",
 				"tasks": [],
 				"stack": [],
-				"dateStart": "octobre 2022",
+				"dateStart": "2024",
 				"dateEnd": "aujourd'hui"
 			},
 			{
@@ -32,12 +32,12 @@
 				"company": "Annor - Boutique e-commerce",
 				"link": "https://annor-atelier.fr",
 				"tasks": [
-					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> conçue en 2 mois, puis maintenue",
+					"<strong>E-commerce</strong> : boutique <b>Medusa</b> et <b>Next.js</b> en <b>TypeScript</b>, conçue en 2 mois, puis maintenance ponctuelle",
 					"<strong>Paiement et livraison</strong> : module <b>Payplug</b> sur mesure, cartes cadeaux, points relais Mondial Relay"
 				],
 				"stack": [],
-				"dateStart": "mai 2026",
-				"dateEnd": "aujourd'hui"
+				"dateStart": "À partir de mai 2026 (2 mois + maintenance)",
+				"dateEnd": ""
 			},
 			{
 				"title": "Maintenance de l'infrastructure des sites web des clients d'Hopinnov, dont le Low-tech Lab (intervention ponctuelle)",
@@ -55,7 +55,7 @@
 				"description": "",
 				"company": "Uptime - SaaS MedTech",
 				"tasks": [
-					"<strong>Développement et DevOps</strong> : <b>Node.js</b>, <b>Next.js</b>, <b>PostgreSQL</b>, <b>Docker</b> sur <b>Google Cloud</b>"
+					"<strong>Développement et DevOps</strong> : <b>TypeScript</b>, <b>Node.js</b>, <b>Next.js</b>, <b>PostgreSQL</b>, <b>Docker</b> sur <b>Google Cloud</b>"
 				],
 				"stack": [],
 				"dateStart": "juin 2025",
@@ -67,13 +67,13 @@
 				"company": "LaPetitePouzerie.fr - Site de réservation",
 				"link": "https://www.lapetitepouzerie.fr",
 				"tasks": [
-					"<strong>Développement</strong> : <b>NestJS</b> et <b>Next.js</b>, maquette <b>Figma</b>, conçu en 3 mois puis maintenu",
+					"<strong>Développement</strong> : <b>NestJS</b> et <b>Next.js</b> en <b>TypeScript</b>, maquette <b>Figma</b>, conçu en 2 mois, puis maintenance ponctuelle",
 					"<strong>Réservations</strong> : calendrier des disponibilités, paiement <b>Stripe</b> de l'acompte ou du solde",
 					"<strong>Maintenance</strong> : référencement, sécurité, accessibilité et tests"
 				],
 				"stack": [],
-				"dateStart": "mars 2024",
-				"dateEnd": "aujourd'hui"
+				"dateStart": "À partir de mars 2024 (2 mois + maintenance)",
+				"dateEnd": ""
 			}
 		],
 		[
@@ -84,12 +84,12 @@
 				"link": "https://www.gamewisher.com",
 				"tasks": [
 					"<strong>Audience</strong> : 12 500 jeux référencés, jusqu'à 2 900 visites par mois depuis Google",
-					"<strong>Développement</strong> : API <b>NestJS</b> et <b>MongoDB</b>, site <b>React</b> et <b>Next.js</b>, scraping de l'App Store et du Play Store",
+					"<strong>Développement</strong> : <b>TypeScript</b> de bout en bout, API <b>NestJS</b> et <b>MongoDB</b>, site <b>React</b> et <b>Next.js</b>, scraping des stores",
 					"<strong>Abonnements Premium</strong> : paiement <b>Stripe</b>, forfaits réglables depuis le back-office",
 					"<strong>Qualité et hébergement</strong> : <b>Vitest</b> et <b>GitHub Actions</b> (80 % de couverture), <b>Docker</b> et <b>Coolify</b> sur un VPS"
 				],
 				"stack": [],
-				"dateStart": "novembre 2022",
+				"dateStart": "2022",
 				"dateEnd": "aujourd'hui"
 			}
 		],
@@ -119,8 +119,8 @@
 					"<strong>Communauté</strong> : 150 vidéos, 2 000 abonnés, 320 000 vues, serveur Discord de 3 000 membres"
 				],
 				"stack": [],
-				"dateStart": "avril 2019",
-				"dateEnd": "octobre 2022 (3 ans 7 mois)"
+				"dateStart": "2019",
+				"dateEnd": "2022 (3 ans)"
 			}
 		],
 		[
@@ -130,7 +130,7 @@
 				"company": "Thales - Développeur mobile",
 				"tasks": [
 					"<strong>Fonctionnalités</strong> : géolocalisation et suivi des arrêts, vente de e-tickets, supervision des valideurs embarqués",
-					"<strong>Développement</strong> : <b>React Native</b> et <b>MQTT</b>, avec un Product Owner danois, <b>en anglais</b>"
+					"<strong>Développement</strong> : <b>React Native</b> en <b>TypeScript</b> et <b>MQTT</b>, avec un Product Owner danois, <b>en anglais</b>"
 				],
 				"stack": [],
 				"dateStart": 2017,
@@ -176,8 +176,8 @@
 				"company": "Gaminiature - Fondateur",
 				"tasks": [],
 				"stack": [],
-				"dateStart": "avril 2008",
-				"dateEnd": "novembre 2009 (1 an 8 mois)"
+				"dateStart": "2008",
+				"dateEnd": "2009 (1 an)"
 			}
 		]
 	],
