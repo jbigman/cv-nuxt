@@ -14,7 +14,7 @@
 	"drivingLicence": "Permis de conduire B",
 	"githubUrl": "https://github.com/jbigman",
 	"linkedinUrl": "https://www.linkedin.com/in/jeremiegambin/",
-	"description": "Développeur fullstack expérimenté en applications web et mobiles, spécialisé en TypeScript, Node.js et React. Je conçois, développe, déploie et maintiens des produits complets : la plateforme communautaire Gamewisher.com et son jeu multijoueur Eruditor, le site de réservation avec paiement en ligne LaPetitePouzerie.fr, et la boutique en ligne d'Annor, un atelier de petite maroquinerie.",
+	"description": "Développeur fullstack expérimenté en applications web et mobiles, spécialisé en TypeScript, Node.js et React. Je conçois, développe, déploie et maintiens des produits complets : la plateforme communautaire Gamewisher.com et son jeu multijoueur Foggywords, le site de réservation avec paiement en ligne LaPetitePouzerie.fr, et la boutique en ligne d'Annor, un atelier de petite maroquinerie.",
 	"experiences": [
 		[
 			{
@@ -100,8 +100,8 @@
 			{
 				"title": "Jeu multijoueur où l'on dévoile mot par mot un article Wikipédia caché",
 				"description": "",
-				"company": "Eruditor - Créateur & Développeur Fullstack",
-				"link": "https://eruditor.gamewisher.com",
+				"company": "Foggywords - Créateur & Développeur Fullstack",
+				"link": "https://foggywords.gamewisher.com",
 				"tasks": [
 					"<strong>Gameplay</strong> : salons par code, mode équipe, séries chronométrées, article du jour, aussi en activité <b>Discord</b>",
 					"<strong>Monétisation</strong> : parties limitées en gratuit, offre Illimité et encarts publicitaires <b>AdSense</b>",
