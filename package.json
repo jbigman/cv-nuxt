@@ -20,6 +20,6 @@
     "@types/gh-pages": "^6.1.0",
     "@types/node": "^24.10.2",
     "gh-pages": "^6.3.0",
-    "npm-check-updates": "^19.6.6"
+    "npm-check-updates": "^23.1.1"
   }
 }
